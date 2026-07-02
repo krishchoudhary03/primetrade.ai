@@ -1,0 +1,14 @@
+                         sum       mean  median  count  win_rate_%  avg_size_usd  avg_loss_usd
+classification                                                                                
+Extreme Fear    7.391102e+05  34.537862     0.0  21400   37.060748   5349.731843   -257.099629
+Fear            3.357155e+06  54.290400     0.0  61837   42.076750   7816.109931   -156.662401
+Neutral         1.292921e+06  34.307718     0.0  37686   39.699093   4782.732661   -121.727849
+Greed           2.150129e+06  42.743559     0.0  50303   38.482794   5736.884375   -181.967329
+Extreme Greed   2.715171e+06  67.892861     0.0  39992   46.494299   3112.251565   -119.920289
+
+Correlation (FG score vs daily aggregate PnL): -0.0826
+Total trades analyzed: 211,218
+Unique accounts: 32
+Date range: 2023-05-01 to 2025-05-01
+Best avg-PnL regime: Extreme Greed
+Worst avg-PnL regime: Neutral
